@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZMH Penalty Kick ⚽</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Padauk:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="game-container">
+        <header>
+            <h1>⚽ ZMH <span>Penalty Kick</span></h1>
+            <div class="scoreboard">
+                <div class="score-box">
+                    <span class="player-name">Kicker 🦶</span>
+                    <span class="score" id="p1Score">0</span>
+                </div>
+                <div class="vs">VS</div>
+                <div class="score-box">
+                    <span class="player-name">Keeper 🧤</span>
+                    <span class="score" id="p2Score">0</span>
+                </div>
+            </div>
+            <p id="roundInfo">Round 1 / 5 - Kicker's Turn</p>
+        </header>
+
+        <!-- Goal Area -->
+        <div class="goal-area">
+            <!-- Kicker Image (ကန်တဲ့သူ) -->
+            <img src="IMG_5505.png" alt="Kicker" class="kicker-img">
+
+            <div class="goal-net">
+                <!-- Keeper Image (ဖမ်းတဲ့သူ) -->
+                <img src="IMG_5510.png" alt="Keeper" class="keeper-img" id="keeperImg">
+                <div class="ball" id="ball"></div>
+            </div>
+        </div>
+
+        <!-- Status Message -->
+        <div id="resultMessage" class="result-message">ဘယ်နေရာကို ကန်မလဲ / ဖမ်းမလဲ ရွေးပါ</div>
+
+        <!-- Control Buttons -->
+        <div class="controls" id="controls">
+            <button class="choice-btn" data-choice="left" onclick="makeChoice('left')">⬅️ ဘယ်</button>
+            <button class="choice-btn" data-choice="center" onclick="makeChoice('center')">⬆️ အလယ်</button>
+            <button class="choice-btn" data-choice="right" onclick="makeChoice('right')">➡️ ညာ</button>
+        </div>
+
+        <button id="resetBtn" class="reset-btn" onclick="resetGame()">🔄 ပြန်စမယ်</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
