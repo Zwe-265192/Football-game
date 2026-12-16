@@ -10,6 +10,7 @@
 <body>
 
     <div class="game-container">
+        <!-- Header -->
         <header>
             <h1>⚽ ZMH <span>Penalty Kick</span></h1>
             <div class="scoreboard">
@@ -26,32 +27,34 @@
             <p id="roundInfo">Round 1 / 5 - Kicker's Turn</p>
         </header>
 
-        <!-- Pitch / Goal Area -->
-        <div class="pitch-area">
-            <!-- Kicker (ဘယ်ဘက်အောက်) -->
+        <!-- Stadium / Pitch Area -->
+        <div class="stadium">
+            <div class="pitch-lines"></div>
+
+            <!-- Goal Net -->
+            <div class="goal-net" id="goalNet">
+                <!-- Keeper -->
+                <img src="IMG_5510.png" alt="Keeper" class="keeper-img" id="keeperImg">
+            </div>
+
+            <!-- Kicker -->
             <img src="IMG_5505.png.png" alt="Kicker" class="kicker-img" id="kickerImg">
 
             <!-- Ball -->
             <div class="ball" id="ball"></div>
-
-            <!-- Goal Net (ညာဘက်) -->
-            <div class="goal-net">
-                <!-- Keeper (ဂိုးအလယ်) -->
-                <img src="IMG_5510.png" alt="Keeper" class="keeper-img" id="keeperImg">
-            </div>
         </div>
 
         <!-- Status Message -->
-        <div id="resultMessage" class="result-message">ဘယ်နေရာကို ကန်မလဲ / ဖမ်းမလဲ ရွေးပါ</div>
+        <div id="resultMessage" class="result-message">ဘယ်နေရာကို ကန်မလဲ ရွေးပါ</div>
 
-        <!-- Control Buttons -->
-        <div class="controls" id="controls">
-            <button class="choice-btn" data-choice="left" onclick="makeChoice('left')">⬅️ ဘယ်</button>
-            <button class="choice-btn" data-choice="center" onclick="makeChoice('center')">⬆️ အလယ်</button>
-            <button class="choice-btn" data-choice="right" onclick="makeChoice('right')">➡️ ညာ</button>
+        <!-- Controls -->
+        <div class="controls">
+            <button class="choice-btn" onclick="makeChoice('left')">⬅️ ဘယ်</button>
+            <button class="choice-btn" onclick="makeChoice('center')">⬆️ အလယ်</button>
+            <button class="choice-btn" onclick="makeChoice('right')">➡️ ညာ</button>
         </div>
 
-        <button id="resetBtn" class="reset-btn" onclick="resetGame()">🔄 ပြန်စမယ်</button>
+        <button class="reset-btn" onclick="resetGame()">🔄 ပြန်စမယ်</button>
     </div>
 
     <script src="script.js"></script>
